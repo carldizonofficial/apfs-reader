@@ -3,8 +3,8 @@
 Browse Mac (APFS) drives on Windows, copy files from them, or open them in File
 Explorer. It is read-only: it opens the drive without write access and has no code that writes to it.
 
-**Status: early.** Tested on disk images, including ones made by macOS. Please
-keep a backup of anything you can't replace.
+Tested on a physical drive and on disk images made by macOS. Keep a backup of
+anything you can't replace.
 
 Download the installer from <https://corevisionai.space/apfs-reader/>.
 

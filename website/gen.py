@@ -1,7 +1,7 @@
 """Writes the page and the home page section, so both share one preview window."""
 import sys
-SHA,SIZE,VER=sys.argv[1],sys.argv[2],'0.3.1 beta'
-URL='https://downloads.corevisionai.space/windows/APFS-Reader-0.3.1-beta-windows-x64-setup.exe'
+SHA,SIZE,VER=sys.argv[1],sys.argv[2],'0.3.1'
+URL='https://downloads.corevisionai.space/windows/APFS-Reader-0.3.1-windows-x64-setup.exe'
 SRC='https://github.com/carldizonofficial/apfs-reader'
 F='<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M1 5a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2z" fill="#6C8BFF"/></svg>'
 D='<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 1h8l5 5v11a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2z" fill="#C5CCDA"/><path d="M12 1l5 5h-5z" fill="#8E9BAF"/></svg>'
@@ -57,7 +57,7 @@ page=f'''<!doctype html>
 <a class="ar-get" href="{URL}">Download for Windows</a>
 <a class="ar-link" href="{SRC}">Source code</a>
 </div>
-<p class="ar-meta">Free beta, {SIZE}. For 64-bit Windows 10 and 11.</p>
+<p class="ar-meta">Free, {SIZE}. For 64-bit Windows 10 and 11.</p>
 </div>
 {WIN}
 </div>
@@ -74,7 +74,7 @@ page=f'''<!doctype html>
 <div class="ar-split">
 <h2 id="start">Getting started</h2>
 <ol class="ar-steps">
-<li><strong>Run the installer.</strong> Windows will say the publisher is unknown, because this beta isn't signed. Choose More info, then Run anyway. You can check the file against the checksum below first.</li>
+<li><strong>Run the installer.</strong> Windows will say the publisher is unknown, because the installer isn't signed. Choose More info, then Run anyway. You can check the file against the checksum below first.</li>
 <li><strong>Open APFS Reader and plug in the drive.</strong> Windows asks for administrator permission, which reading a disk directly needs.</li>
 <li><strong>Copy files, or connect the drive.</strong> Close the app before you unplug it.</li>
 </ol>
@@ -86,12 +86,12 @@ page=f'''<!doctype html>
 <div class="ar-wrap ar-split">
 <h2 id="limits">What it can't do yet</h2>
 <div>
-<p>This is an early beta. So far it has been tested on one real Mac drive and a set of disk images, so keep a backup of anything you can't replace.</p>
+<p>APFS Reader works with APFS drives that don't have a password. It can't:</p>
 <ul class="ar-no">
-<li>Open password-protected (encrypted) drives</li>
-<li>Read Fusion Drives, or the built-in drive of a newer Mac</li>
-<li>Read older Mac OS Extended (HFS+) drives</li>
-<li>Save, rename or delete files on the Mac drive</li>
+<li>open password-protected (encrypted) drives</li>
+<li>read Fusion Drives, or the built-in drive of a newer Mac</li>
+<li>read older Mac OS Extended (HFS+) drives</li>
+<li>save, rename or delete files on the Mac drive</li>
 </ul>
 </div>
 </div>
@@ -139,7 +139,7 @@ open('index.html','w').write(page)
 CARD='''<a class="s25 card" href="#apfs-reader">
 <span class="s26">APFS Reader</span>
 <span class="s27">Open Mac drives on a Windows PC.</span>
-<span class="ar-tag">Free beta for Windows</span>
+<span class="ar-tag">Free for Windows</span>
 </a>
 '''
 SEC=f'''<section id="apfs-reader" class="ar-home" aria-labelledby="ar-title">
@@ -148,7 +148,7 @@ SEC=f'''<section id="apfs-reader" class="ar-home" aria-labelledby="ar-title">
 <h2 id="ar-title">APFS Reader</h2>
 <p class="ar-lead">Plug a Mac drive into a Windows PC and copy your files off. It's free, open source, and never changes what's on the drive.</p>
 <div class="ar-row"><a class="ar-get" href="/apfs-reader/">Get APFS Reader</a></div>
-<p class="ar-meta">Beta for 64-bit Windows 10 and 11</p>
+<p class="ar-meta">For 64-bit Windows 10 and 11</p>
 </div>
 {WIN}
 </div>
