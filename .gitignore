@@ -1,0 +1,4 @@
+target/
+# Downloaded for building the installer
+*.msi
+*-Setup.exe

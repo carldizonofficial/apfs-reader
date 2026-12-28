@@ -1,0 +1,35 @@
+[package]
+name = "apfsread"
+version = "0.3.1"
+default-run = "apfsread"
+edition = "2021"
+rust-version = "1.85"
+description = "Read-only APFS reader for Windows: list and copy files from Mac drives"
+license = "MIT"
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4.5", features = ["derive"] }
+flate2 = "1"
+lzfse_rust = "0.2"
+sha2 = "0.10"
+unicode-normalization = "0.1"
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.59", features = ["Win32_Foundation", "Win32_Security", "Win32_Security_Authorization", "Win32_Storage_FileSystem", "Win32_System_Console", "Win32_System_IO", "Win32_System_LibraryLoader", "Win32_System_Registry", "Win32_Globalization", "Win32_Graphics_Gdi", "Win32_System_Com", "Win32_System_Threading", "Win32_System_Time", "Win32_UI_Controls", "Win32_UI_HiDpi", "Win32_UI_Input_KeyboardAndMouse", "Win32_UI_Shell", "Win32_UI_Shell_Common", "Win32_UI_WindowsAndMessaging"] }
+
+[profile.release]
+strip = true
+lto = true
+overflow-checks = true
+
+[build-dependencies]
+embed-resource = "3"
+
+[[bin]]
+name = "apfsread"
+path = "src/main.rs"
+
+[[bin]]
+name = "APFSReader"
+path = "src/app/main.rs"
