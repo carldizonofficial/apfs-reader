@@ -6,6 +6,8 @@ Explorer. It is read-only: it opens the drive without write access and has no co
 **Status: early.** Tested on disk images, including ones made by macOS. Please
 keep a backup of anything you can't replace.
 
+Download the installer from <https://corevisionai.space/apfs-reader/>.
+
 ## The app
 
 Run the installer, then open **APFS Reader** from the Start menu. Windows asks
